@@ -1,36 +1,36 @@
 {
- "updatedAt": "2026-11-25T17:00:00Z",
+ "updatedAt": "2026-12-08T11:49:34Z",
  "source": "Written by an agent from the calendar. Judgement, not measurement.",
  "watch": [
-  {
-   "date": "2026-11-25",
-   "level": "high",
-   "title": "A 13-hour day, then a late drive",
-   "detail": "Shift until 20:15, then Reading to Somerset from 20:30 to 23:30. Last night's 10 h sleep is a better base than the earlier late drives. Straight there, no extra stops, and not if already tired."
-  },
-  {
-   "date": "2026-11-26",
-   "level": "low",
-   "title": "Not a rest day",
-   "detail": "Lunch, then the drive back from 16:00 to 19:00 makes 5.5 h of commitments. Keep the evening after 19:00 clear."
-  },
-  {
-   "date": "2026-12-02",
-   "level": "medium",
-   "title": "Early shift, then the car swap",
-   "detail": "A 06:00 leave for a 07:00 to 13:00 shift, then the Southampton car swap from 16:50 to 19:30. The CS2PP progress feedback at 09:00 falls inside the shift, so one of them has to give. Nothing is booked after 19:30, which leaves room for an early night before Cornwall."
-  },
-  {
-   "date": "2026-12-06",
-   "level": "medium",
-   "title": "Drive home after checkout",
-   "detail": "Checkout is 09:30 and the return drive is not in the calendar. Monday has lectures, Town Night and an all-day engineer visit in Somerset, which cannot all happen."
-  },
   {
    "date": "2026-12-08",
    "level": "medium",
    "title": "Late car swap after swim",
-   "detail": "Practical, lecture, swim, then Southampton and back by 22:45. Straight to sleep afterwards."
+   "detail": "Practical 11:00 to 13:00, lecture 16:00 to 18:00, swim 19:00 to 20:00, then the Southampton car swap from 20:05, back about 22:45. Straight to bed afterwards."
+  },
+  {
+   "date": "2026-12-09",
+   "level": "medium",
+   "title": "Uniform fitting clashes with the practical",
+   "detail": "The uniform fitting is at 10:00 at RAF Benson, and the CS2PP practical runs 09:00 to 11:00 in Reading. One of them has to give."
+  },
+  {
+   "date": "2026-12-10",
+   "level": "high",
+   "title": "Report due, then a late social",
+   "detail": "The CS2DA report is due at 12:00, the CS2SE practical runs 14:00 to 16:00, and the Surf Society Christmas social runs from 19:30 to 01:00. The interview is at 10:20 the next morning, so submit early and leave the social in time for a full night."
+  },
+  {
+   "date": "2026-12-11",
+   "level": "medium",
+   "title": "Interview after a late night",
+   "detail": "Interview 10:20 to 11:30 on Teams, the morning after a social that ends at 01:00. The swim club formal is the same day (time not set yet), and swim training is still in the calendar at 19:00."
+  },
+  {
+   "date": "2026-12-18",
+   "level": "medium",
+   "title": "Report due, flight the next evening",
+   "detail": "The CS2SE report is due, then the cinema from 19:30 to 22:45, which clashes with swim training. The flight leaves at 18:20 the next day, and swim training on Sun 20 Dec is still in the calendar."
   }
  ],
  "habits": [

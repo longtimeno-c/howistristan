@@ -226,7 +226,9 @@
       if (streak.next) line += `; the next one is ${dayName(streak.next)}`;
       bits.push(line + '.');
     } else if (streak && streak.days === 0) bits.push('Today is a rest day.');
-    return { head: table[acute][chronic], sub: bits.join(' '), acute, chronic, sleep: s, streak };
+    // With nothing from the watch for a week, the calendar alone cannot say how he is.
+    const head = acute === 'unknown' && s.n === 0 ? 'Hard to say without the watch.' : table[acute][chronic];
+    return { head, sub: bits.join(' '), acute, chronic, sleep: s, streak };
   }
 
   function nowState(now, today) {

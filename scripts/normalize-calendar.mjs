@@ -96,6 +96,13 @@ export function normalize(raw, cfg, now = new Date()) {
     if (next) next.clash = x.clash;
   }
 
+  // ...and the other way: a journey to a session that is not happening is not happening either.
+  for (const x of timed) {
+    if (x.clash || !x.routine || x.cat !== 'travel') continue;
+    const next = timed.find((y) => y.routine && y.clash && y.s === x.e);
+    if (next) x.clash = next.clash;
+  }
+
   return out.map(({ s, e, away, ...x }) => {
     const o = { start: x.start, end: x.end, cat: x.cat, label: x.label };
     if (x.allDay) o.allDay = true;
