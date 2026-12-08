@@ -541,6 +541,12 @@
     if (base.hrv != null) cells.push([`${base.hrv} ms`, `average overnight HRV${base.hrvLow != null ? `, low of ${base.hrvLow}` : ''}`]);
     fill($('sleep-stats'), cells.map(([v, c]) => h('div', { class: 'stat' }, h('div', { class: 'v' }, v), h('div', { class: 'c' }, c))));
     asof('body-asof', 'body', now, 30);
+    // Say why, rather than just "out of date": the watch feed only exists once Garmin is connected.
+    const lastNight = [...bodyDays()].reverse().find(measured);
+    if (!D.heart && lastNight && now - dayStart(lastNight.date) > 2 * 24 * HOUR) {
+      $('body-asof').textContent = `No watch data since ${dayName(lastNight.date)} · Garmin not connected yet`;
+      $('body-asof').className = 'asof stale';
+    }
   }
 
   let heartHover = null;
