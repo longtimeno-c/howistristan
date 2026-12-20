@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:47:45.708Z",
+ "updatedAt": "2026-12-20T17:32:36.379Z",
  "source": "GitHub API: public activity",
  "login": "longtimeno-c",
  "notes": [
@@ -27,7 +27,7 @@
   "2026-11-13": 2,
   "2026-11-25": 5,
   "2026-11-26": 3,
-  "2026-11-27": 11,
+  "2026-11-27": 8,
   "2026-11-28": 16,
   "2026-11-29": 13,
   "2026-12-01": 7,
@@ -59,9 +59,9 @@
   6,
   1,
   0,
-  8,
+  6,
   12,
-  3,
+  2,
   3,
   7,
   10,
@@ -69,6 +69,31 @@
   8
  ],
  "recent": [
+  {
+   "at": "2026-12-20T16:09:06Z",
+   "what": "Issue",
+   "repo": "mediaviewer"
+  },
+  {
+   "at": "2026-12-20T16:09:05Z",
+   "what": "Pull request",
+   "repo": "mediaviewer"
+  },
+  {
+   "at": "2026-12-20T15:56:16Z",
+   "what": "Pull request",
+   "repo": "mediaviewer"
+  },
+  {
+   "at": "2026-12-20T15:55:48Z",
+   "what": "Pull request",
+   "repo": "mediaviewer"
+  },
+  {
+   "at": "2026-12-20T14:48:47Z",
+   "what": "Pull request",
+   "repo": "mediaviewer"
+  },
   {
    "at": "2026-12-20T08:03:08Z",
    "what": "Issue",
@@ -82,31 +107,6 @@
   {
    "at": "2026-12-18T10:30:59Z",
    "what": "Pushed",
-   "repo": "mediaviewer"
-  },
-  {
-   "at": "2026-12-18T03:52:12Z",
-   "what": "Pull request",
-   "repo": "mediaviewer"
-  },
-  {
-   "at": "2026-12-18T03:51:09Z",
-   "what": "Created",
-   "repo": "mediaviewer"
-  },
-  {
-   "at": "2026-12-18T02:15:14Z",
-   "what": "Pushed",
-   "repo": "mediaviewer"
-  },
-  {
-   "at": "2026-12-18T01:33:35Z",
-   "what": "Pull request",
-   "repo": "mediaviewer"
-  },
-  {
-   "at": "2026-12-18T01:33:34Z",
-   "what": "Created",
    "repo": "mediaviewer"
   }
  ],
